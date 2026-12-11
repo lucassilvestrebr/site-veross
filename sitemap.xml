@@ -4,7 +4,7 @@
   <!-- ── Home ── -->
   <url>
     <loc>https://www.veross.com.br/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -12,7 +12,7 @@
   <!-- ── Institucional ── -->
   <url>
     <loc>https://www.veross.com.br/sobre.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -28,7 +28,7 @@
   <!-- ── Materiais ── -->
   <url>
     <loc>https://www.veross.com.br/materiais.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -36,7 +36,7 @@
   <!-- ── Blog ── -->
   <url>
     <loc>https://www.veross.com.br/blog.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -44,7 +44,7 @@
   <!-- ── Artigos ── -->
   <url>
     <loc>https://www.veross.com.br/blog/o-que-e-arquitetura-comercial-b2b.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -58,13 +58,13 @@
   </url>
   <url>
     <loc>https://www.veross.com.br/solucoes/tecnologia-comercial.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://www.veross.com.br/solucoes/operacao-comercial.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -103,9 +103,24 @@
 
   <url>
     <loc>https://www.veross.com.br/blog/metodo-mhma-mentalidade-habilidades-metodo-acao.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
+  </url>
+
+
+  <!-- ── Adicionadas ── -->
+  <url>
+    <loc>https://www.veross.com.br/blog/como-estruturar-vendas-b2b-no-brasil-em-2026.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://www.veross.com.br/placar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
   </url>
 
 </urlset>
