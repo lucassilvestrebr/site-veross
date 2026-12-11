@@ -1590,7 +1590,7 @@ function tFaq(btn) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         fields:  fields,
-        context: { pageUri: window.location.href, pageName: document.title }
+        context: { pageUri: window.location.href, pageName: document.title, hutk: (document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/) || [])[1] }
       })
     })
     .then(function () { setLoading(false); proceed(); })
@@ -1622,7 +1622,7 @@ window.goWhiteP = function (btn) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         fields: [{ objectTypeId: '0-1', name: 'email', value: e }],
-        context: { pageUri: location.href, pageName: document.title }
+        context: { pageUri: location.href, pageName: document.title, hutk: (document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/) || [])[1] }
       })
     }).then(function () { location.href = dest; })
       .catch(function () { location.href = dest; });

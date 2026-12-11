@@ -59,7 +59,7 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           fields: [{ objectTypeId: '0-1', name: 'email', value: v }],
-          context: { pageUri: window.location.href, pageName: document.title }
+          context: { pageUri: window.location.href, pageName: document.title, hutk: (document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/) || [])[1] }
         })
       }).then(function () { window.location.href = dest; })
         .catch(function () { window.location.href = dest; });
