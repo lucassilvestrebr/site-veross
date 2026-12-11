@@ -588,8 +588,8 @@ hr.bc-hr { border: none; border-top: 1px solid var(--bd2); margin: 16px 0; }
 </script>
 <!-- ── Analytics ── -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FV8KJWQSPW"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FV8KJWQSPW');</script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","x0ds55qfbj");</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=localStorage.getItem('veross_cookies')}catch(e){}var ok=c==='accepted';gtag('consent','default',{analytics_storage:ok?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});window.verossLoadClarity=function(){if(window.__vClarity)return;window.__vClarity=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","x0ds55qfbj");};if(ok)window.verossLoadClarity();})();gtag('js',new Date());gtag('config','G-FV8KJWQSPW');</script>
+
 </head>
 <body>
 
@@ -1628,11 +1628,11 @@ window.goWhiteP = function (btn) {
   }
 };
 </script>
-<!-- ── IP Tracking → n8n ── -->
+<!-- ── IP Tracking → n8n (só após consentimento) ── -->
 <script>
-(function() {
+window.verossTrackIP = function() {
+  if (window.__vIP) return; window.__vIP = 1;
   if (/localhost|127\.0\.0\.1/.test(window.location.hostname)) return;
-  if (localStorage.getItem('veross_cookies') === 'rejected') return;
   fetch('https://ipinfo.io/json')
     .then(function(r) { return r.json(); })
     .then(function(d) {
@@ -1652,7 +1652,8 @@ window.goWhiteP = function (btn) {
       }).catch(function(){});
     })
     .catch(function(){});
-})();
+};
+try { if (localStorage.getItem('veross_cookies') === 'accepted') window.verossTrackIP(); } catch(e) {}
 </script>
 <!-- ── Cookie Banner (LGPD) ── -->
 <style>#cookie-bar{position:fixed;bottom:0;left:0;right:0;z-index:9997;background:#060923;border-top:1px solid rgba(255,255,255,.08);padding:16px 52px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;transform:translateY(100%);transition:transform .4s ease}#cookie-bar.show{transform:translateY(0)}#cookie-bar p{font-size:13px;color:rgba(255,255,255,.48);line-height:1.6;margin:0;flex:1;min-width:200px}#cookie-bar p a{color:#AE8A56;text-decoration:none}#cookie-bar p a:hover{text-decoration:underline}.ck-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}.ck-accept{background:#AE8A56;color:#060923;border:none;padding:9px 22px;border-radius:100px;font-family:'League Spartan',sans-serif;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:background .2s;white-space:nowrap}.ck-accept:hover{background:#C9A97A}.ck-reject{background:transparent;color:rgba(255,255,255,.3);border:none;font-size:12px;cursor:pointer;padding:4px 8px;transition:color .2s;font-family:'Mulish',sans-serif;white-space:nowrap}.ck-reject:hover{color:rgba(255,255,255,.55)}@media(max-width:768px){#cookie-bar{padding:16px 20px;flex-direction:column;align-items:flex-start}.ck-actions{width:100%}}#cookie-bar.show~#wa-float{bottom:90px}@media(max-width:768px){#cookie-bar.show~#wa-float{bottom:144px}}</style>
@@ -1663,6 +1664,7 @@ window.goWhiteP = function (btn) {
   setTimeout(function(){ var b=document.getElementById('cookie-bar'); if(b) b.classList.add('show'); }, 700);
   window.verossCK = function(ok){
     localStorage.setItem('veross_cookies', ok ? 'accepted' : 'rejected');
+    if(ok){ gtag('consent','update',{analytics_storage:'granted'}); window.verossLoadClarity && window.verossLoadClarity(); window.verossTrackIP && window.verossTrackIP(); }
     var b=document.getElementById('cookie-bar');
     if(b){ b.classList.remove('show'); setTimeout(function(){ if(b.parentNode) b.parentNode.removeChild(b); }, 420); }
   };
