@@ -25,8 +25,9 @@
 <meta name="twitter:image:alt" content="Placar de Negócios — Veross" />
 <link rel="icon" href="favicon-light.ico" sizes="any">
 <link rel="icon" href="favicon-dark.ico" sizes="any" media="(prefers-color-scheme: dark)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;500;600;700;800;900&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/league-spartan-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mulish-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: 'League Spartan'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/league-spartan-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;} @font-face { font-family: 'League Spartan'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/league-spartan-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face { font-family: 'Mulish'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url(/fonts/mulish-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;} @font-face { font-family: 'Mulish'; font-style: normal; font-display: swap; font-weight: 200 1000; src: url(/fonts/mulish-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face { font-family: 'Mulish'; font-style: italic; font-display: swap; font-weight: 200 1000; src: url(/fonts/mulish-latin-ext-wght-italic.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;} @font-face { font-family: 'Mulish'; font-style: italic; font-display: swap; font-weight: 200 1000; src: url(/fonts/mulish-latin-wght-italic.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face { font-family: 'DM Mono'; font-style: normal; font-display: swap; font-weight: 400; src: url(/fonts/dm-mono-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;} @font-face { font-family: 'DM Mono'; font-style: normal; font-display: swap; font-weight: 400; src: url(/fonts/dm-mono-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face { font-family: 'DM Mono'; font-style: normal; font-display: swap; font-weight: 500; src: url(/fonts/dm-mono-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;} @font-face { font-family: 'DM Mono'; font-style: normal; font-display: swap; font-weight: 500; src: url(/fonts/dm-mono-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FV8KJWQSPW"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=localStorage.getItem('veross_cookies')}catch(e){}var ok=c==='accepted';gtag('consent','default',{analytics_storage:ok?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});window.verossLoadClarity=function(){};if(ok)window.verossLoadClarity();})();gtag('js',new Date());gtag('config','G-FV8KJWQSPW');</script>
 <style>
@@ -149,20 +150,20 @@ body { background: var(--azul); color: var(--tx); font-family: 'Mulish', sans-se
 
 /* ── FOOTER v2 ── */
 .fv2 { padding: 64px 52px 52px; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 280px 1fr; gap: 80px; align-items: start; }
-.fv2-desc { font-size: 13px; font-weight: 300; color: rgba(255,255,255,.35); line-height: 1.85; margin-bottom: 28px; max-width: 260px; }
+.fv2-desc { font-size: 13px; font-weight: 300; color: rgba(255,255,255,.6); line-height: 1.85; margin-bottom: 28px; max-width: 260px; }
 .fv2-subscribe { display: flex; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 100px; padding: 5px 5px 5px 18px; margin-bottom: 24px; max-width: 280px; }
 .fv2-email { background: transparent; border: none; outline: none; color: var(--branco); font-family: 'Mulish', sans-serif; font-size: 13px; flex: 1; min-width: 0; }
 .fv2-email::placeholder { color: rgba(255,255,255,.25); }
 .fv2-sub-btn { background: var(--dou); color: var(--azul); border: none; border-radius: 100px; padding: 9px 20px; font-family: 'League Spartan', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; transition: background .2s; white-space: nowrap; }
 .fv2-sub-btn:hover { background: var(--dou-lt); }
 .fv2-social { display: flex; gap: 10px; }
-.fv2-soc { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.4); text-decoration: none; transition: border-color .2s, color .2s; }
+.fv2-soc { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.6); text-decoration: none; transition: border-color .2s, color .2s; }
 .fv2-soc:hover { border-color: var(--dou); color: var(--dou); }
 .fv2-soc svg { width: 16px; height: 16px; }
 .fv2-links { display: grid; grid-template-columns: repeat(4,1fr); gap: 28px; }
 .fv2-col { display: flex; flex-direction: column; gap: 10px; }
 .fv2-col-head { font-family: 'League Spartan', sans-serif; font-size: 13px; font-weight: 700; color: var(--branco); letter-spacing: .03em; margin-bottom: 6px; }
-.fv2-col a { font-size: 13px; color: rgba(255,255,255,.38); text-decoration: none; transition: color .2s; line-height: 1.5; }
+.fv2-col a { font-size: 13px; color: rgba(255,255,255,.6); text-decoration: none; transition: color .2s; line-height: 1.5; }
 .fv2-col a:hover { color: var(--dou); }
 .fv2-bottom { max-width: 1200px; margin: 0 auto; padding: 20px 52px 32px; border-top: 1px solid rgba(255,255,255,.07); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .footer-logo { display: flex; align-items: center; margin-bottom: 14px; }
@@ -207,6 +208,7 @@ footer { background: var(--azul); border-top: 1px solid rgba(255,255,255,.06); }
 </style>
 </head>
 <body>
+<main id="conteudo">
 
 <!-- ── PAGE HERO ── -->
 <div class="placar-hero">
@@ -349,6 +351,7 @@ footer { background: var(--azul); border-top: 1px solid rgba(255,255,255,.06); }
   </div>
 </section>
 
+</main>
 <!-- ── Nav + Footer + Analytics via _nav.js ── -->
 <script src="_nav.js"></script>
 

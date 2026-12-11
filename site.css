@@ -85,20 +85,20 @@ body { background:var(--bg); color:var(--tx); font-family:'Mulish',sans-serif; f
 /* ── FOOTER ── */
 footer { background:var(--azul); }
 .fv2 { padding:64px 52px 52px; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:280px 1fr; gap:80px; align-items:start; }
-.fv2-desc { font-size:13px; font-weight:300; color:rgba(255,255,255,.35); line-height:1.85; margin-bottom:28px; max-width:260px; }
+.fv2-desc { font-size:13px; font-weight:300; color:rgba(255,255,255,.6); line-height:1.85; margin-bottom:28px; max-width:260px; }
 .fv2-subscribe { display:flex; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:100px; padding:5px 5px 5px 18px; margin-bottom:24px; max-width:280px; }
 .fv2-email { background:transparent; border:none; outline:none; color:var(--branco); font-family:'Mulish',sans-serif; font-size:13px; flex:1; min-width:0; }
 .fv2-email::placeholder { color:rgba(255,255,255,.25); }
 .fv2-sub-btn { background:var(--dou); color:var(--azul); border:none; border-radius:100px; padding:9px 20px; font-family:'League Spartan',sans-serif; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:background .2s; flex-shrink:0; }
 .fv2-sub-btn:hover { background:var(--dou-lt); }
 .fv2-social { display:flex; gap:10px; }
-.fv2-soc { width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,.12); display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.4); text-decoration:none; transition:border-color .2s,color .2s; }
+.fv2-soc { width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,.12); display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.6); text-decoration:none; transition:border-color .2s,color .2s; }
 .fv2-soc:hover { border-color:var(--dou); color:var(--dou); }
 .fv2-soc svg { width:16px; height:16px; }
 .fv2-links { display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
 .fv2-col { display:flex; flex-direction:column; gap:10px; }
 .fv2-col-head { font-family:'League Spartan',sans-serif; font-size:13px; font-weight:700; color:var(--branco); margin-bottom:6px; }
-.fv2-col a { font-size:13px; color:rgba(255,255,255,.38); text-decoration:none; transition:color .2s; line-height:1.5; }
+.fv2-col a { font-size:13px; color:rgba(255,255,255,.6); text-decoration:none; transition:color .2s; line-height:1.5; }
 .fv2-col a:hover { color:var(--dou); }
 .footer-logo { display:flex; align-items:center; }
 .footer-logo img { height:52px; width:auto; filter:brightness(0) invert(1); }
