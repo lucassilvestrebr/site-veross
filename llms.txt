@@ -78,7 +78,7 @@ Página: [https://www.veross.com.br/solucoes/educacao-comercial.html](https://ww
 
 ### 2. Tecnologia Comercial
 Ferramentas, automações e agentes de IA aplicados à prospecção, qualificação e gestão.
-- AlessIA Flow: plataforma de automação e agentes de IA para prospecção e qualificação B2B. (Grafia com "IA" em maiúsculo — intencional.)
+- AlessIA Flow: plataforma de automação e agentes de IA para prospecção e qualificação B2B. Site: https://www.alessia.app.br (Grafia com "IA" em maiúsculo — intencional.)
 - Veross Scraper AI: geração de listas de prospecção B2B com mais de 40 dados por lead via inteligência artificial.
 - Meetime Flow: plataforma de Sales Engagement para estruturar SDRs e cadências de pré-vendas.
 - Onvox: infraestrutura de telefonia comercial UCaaS, Call Center e Omnichannel integrada ao CRM.
