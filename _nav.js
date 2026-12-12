@@ -82,7 +82,7 @@
     setTimeout(function(){ ckBar.classList.add('show'); }, 700);
     window.verossCK = function(ok) {
       localStorage.setItem('veross_cookies', ok ? 'accepted' : 'rejected');
-      if (ok) { if (window.gtag) gtag('consent', 'update', { analytics_storage: 'granted' }); if (window.verossLoadClarity) window.verossLoadClarity(); if (window.verossTrackIP) window.verossTrackIP(); if (window.verossLoadMarketing) window.verossLoadMarketing(); }
+      if (ok) { if (window.gtag) gtag('consent', 'update', { analytics_storage: 'granted' }); if (window.verossLoadClarity) window.verossLoadClarity(); if (window.verossLoadMarketing) window.verossLoadMarketing(); }
       ckBar.classList.remove('show');
       setTimeout(function(){ if(ckBar.parentNode) ckBar.parentNode.removeChild(ckBar); }, 420);
     };
@@ -104,32 +104,6 @@
   document.body.appendChild(waBtn);
 
 
-  // ── IP Tracking → n8n (só após consentimento) ──
-  window.verossTrackIP = function() {
-    if (window.__vIP) return; window.__vIP = 1;
-    if (/localhost|127\.0\.0\.1/.test(window.location.hostname)) return;
-    fetch('https://ipinfo.io/json')
-      .then(function(r) { return r.json(); })
-      .then(function(d) {
-        fetch('https://webhook.veross.com.br/webhook/scrap-site-veross', {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify({
-            ip:        d.ip        || '',
-            org:       d.org       || '',
-            city:      d.city      || '',
-            region:    d.region    || '',
-            country:   d.country   || '',
-            page:      window.location.href,
-            referrer:  document.referrer || '',
-            timestamp: new Date().toISOString()
-          })
-        });
-      })
-      .catch(function(){});
-  };
-  try { if (localStorage.getItem('veross_cookies') === 'accepted') window.verossTrackIP(); } catch(e) {}
 
   // Fade-in observer
   var fis = document.querySelectorAll('.fi');
