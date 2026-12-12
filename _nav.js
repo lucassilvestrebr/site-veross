@@ -82,7 +82,7 @@
     setTimeout(function(){ ckBar.classList.add('show'); }, 700);
     window.verossCK = function(ok) {
       localStorage.setItem('veross_cookies', ok ? 'accepted' : 'rejected');
-      if (ok) { if (window.gtag) gtag('consent', 'update', { analytics_storage: 'granted' }); if (window.verossLoadClarity) window.verossLoadClarity(); if (window.verossLoadMarketing) window.verossLoadMarketing(); }
+      if (ok) { if (window.gtag) gtag('consent', 'update', { analytics_storage: 'granted' }); if (window.verossLoadClarity) window.verossLoadClarity(); if (window.verossLoadMarketing) window.verossLoadMarketing(); if (window.Snitcher && window.Snitcher.giveCookieConsent) window.Snitcher.giveCookieConsent(); } else if (window.Snitcher && window.Snitcher.denyCookieConsent) { window.Snitcher.denyCookieConsent(); }
       ckBar.classList.remove('show');
       setTimeout(function(){ if(ckBar.parentNode) ckBar.parentNode.removeChild(ckBar); }, 420);
     };
@@ -151,6 +151,20 @@
     document.head.appendChild(tc);
   }
 
+  // ── Snitcher: carrega sem cookies (waitForConsent) e só guarda identidade após o Aceitar; não carrega se o visitante recusou ──
+  (function() {
+    var ck = null; try { ck = localStorage.getItem('veross_cookies'); } catch(e) {}
+    if (ck === 'rejected' || /localhost|127\.0\.0\.1/.test(window.location.hostname)) return;
+      !function(e){"use strict";var t=e&&e.namespace;if(t&&e.profileId&&e.cdn){var i=window[t];if(i&&Array.isArray(i)||(i=window[t]=[]),!i.initialized&&!i._loaded)if(i._loaded)console&&console.warn("[Radar] Duplicate initialization attempted");else{i._loaded=!0;["track","page","identify","company","group","alias","ready","debug","on","off","once","trackClick","trackSubmit","trackLink","trackForm","pageview","screen","reset","register","setAnonymousId","addSourceMiddleware","addIntegrationMiddleware","addDestinationMiddleware","giveCookieConsent","denyCookieConsent"].forEach((function(e){var a;i[e]=(a=e,function(){var e=window[t];if(e.initialized)return e[a].apply(e,arguments);var i=[].slice.call(arguments);return i.unshift(a),e.push(i),e})})),-1===e.apiEndpoint.indexOf("http")&&(e.apiEndpoint="https://"+e.apiEndpoint),i.bootstrap=function(){var t,i=document.createElement("script");i.async=!0,i.type="text/javascript",i.id="__radar__",i.setAttribute("data-settings",JSON.stringify(e)),i.src=[-1!==(t=e.cdn).indexOf("http")?"":"https://",t,"/releases/latest/radar.min.js"].join("");var a=document.scripts[0];a.parentNode.insertBefore(i,a)},i.bootstrap()}}else"undefined"!=typeof console&&console.error("[Radar] Configuration incomplete")}({
+        "apiEndpoint": "radar.snitcher.com",
+        "cdn": "cdn.snitcher.com",
+        "namespace": "Snitcher",
+        "profileId": "sRfE9IZO3p",
+        "waitForConsent": true
+      });
+    if (ck === 'accepted') window.Snitcher.giveCookieConsent();
+  })();
+
   // ── Marketing (HubSpot, Meta Pixel, LinkedIn): só após consentimento ──
   window.verossLoadMarketing = function() {
     if (window.__vMkt) return; window.__vMkt = 1;
@@ -211,16 +225,6 @@
       imgLi.src = 'https://px.ads.linkedin.com/collect/?pid=538990961&fmt=gif';
       noscriptLi.appendChild(imgLi);
       document.body && document.body.appendChild(noscriptLi);
-    })();
-    // ── Snitcher (identificação de empresas visitantes) ──
-    (function() {
-      if (/localhost|127\.0\.0\.1/.test(window.location.hostname)) return;
-      !function(e){"use strict";var t=e&&e.namespace;if(t&&e.profileId&&e.cdn){var i=window[t];if(i&&Array.isArray(i)||(i=window[t]=[]),!i.initialized&&!i._loaded)if(i._loaded)console&&console.warn("[Radar] Duplicate initialization attempted");else{i._loaded=!0;["track","page","identify","company","group","alias","ready","debug","on","off","once","trackClick","trackSubmit","trackLink","trackForm","pageview","screen","reset","register","setAnonymousId","addSourceMiddleware","addIntegrationMiddleware","addDestinationMiddleware","giveCookieConsent","denyCookieConsent"].forEach((function(e){var a;i[e]=(a=e,function(){var e=window[t];if(e.initialized)return e[a].apply(e,arguments);var i=[].slice.call(arguments);return i.unshift(a),e.push(i),e})})),-1===e.apiEndpoint.indexOf("http")&&(e.apiEndpoint="https://"+e.apiEndpoint),i.bootstrap=function(){var t,i=document.createElement("script");i.async=!0,i.type="text/javascript",i.id="__radar__",i.setAttribute("data-settings",JSON.stringify(e)),i.src=[-1!==(t=e.cdn).indexOf("http")?"":"https://",t,"/releases/latest/radar.min.js"].join("");var a=document.scripts[0];a.parentNode.insertBefore(i,a)},i.bootstrap()}}else"undefined"!=typeof console&&console.error("[Radar] Configuration incomplete")}({
-        "apiEndpoint": "radar.snitcher.com",
-        "cdn": "cdn.snitcher.com",
-        "namespace": "Snitcher",
-        "profileId": "sRfE9IZO3p"
-      });
     })();
   };
   try { if (localStorage.getItem('veross_cookies') === 'accepted') window.verossLoadMarketing(); } catch(e) {}
