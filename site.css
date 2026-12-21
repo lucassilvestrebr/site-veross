@@ -110,7 +110,7 @@ footer { background:var(--azul); }
 .cta-deco { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
 .cta-h2 { font-size:clamp(28px,4vw,52px); color:var(--branco); max-width:680px; margin:0 auto 16px; }
 .cta-h2 em { font-style:normal; color:var(--dou-lt); }
-.cta-sub { font-size:16px; font-weight:300; color:rgba(255,255,255,.36); max-width:440px; margin:0 auto 52px; line-height:1.8; }
+.cta-sub { font-size:16px; font-weight:300; color:rgba(255,255,255,.62); max-width:440px; margin:0 auto 52px; line-height:1.8; }
 .cta-form { display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:520px; margin:0 auto 12px; }
 .cta-form input { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.1); border-radius:var(--r); padding:14px 18px; color:var(--branco); font-family:'Mulish',sans-serif; font-size:14px; outline:none; transition:border-color .2s; width:100%; }
 .cta-form input::placeholder { color:rgba(255,255,255,.2); }
@@ -118,7 +118,7 @@ footer { background:var(--azul); }
 .cta-form .full { grid-column:1/-1; }
 .cta-btn { display:block; width:100%; max-width:520px; margin:0 auto; background:var(--dou); color:var(--azul); border:none; padding:16px; border-radius:100px; font-family:'League Spartan',sans-serif; font-size:14px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; cursor:pointer; transition:background .2s; }
 .cta-btn:hover { background:var(--dou-lt); }
-.cta-alt { margin-top:14px; font-size:13px; color:rgba(255,255,255,.25); }
+.cta-alt { margin-top:14px; font-size:13px; color:rgba(255,255,255,.62); }
 .cta-alt a { color:var(--dou-lt); text-decoration:none; }
 
 /* ── FADE IN ── */

@@ -83,7 +83,7 @@ body { background: var(--azul); color: var(--tx); font-family: 'Mulish', sans-se
 .ham.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 .mob { display: none; position: fixed; top: var(--nav-h); left: 0; right: 0; bottom: 0; background: rgba(6,9,35,.97); backdrop-filter: blur(24px); z-index: 900; flex-direction: column; align-items: center; justify-content: center; gap: 4px; opacity: 0; pointer-events: none; transition: opacity .3s; }
 .mob.open { opacity: 1; pointer-events: all; }
-.mob a { font-family: 'League Spartan', sans-serif; font-size: clamp(28px,7vw,44px); font-weight: 800; color: rgba(255,255,255,.28); text-decoration: none; transition: color .2s; padding: 6px 0; }
+.mob a { font-family: 'League Spartan', sans-serif; font-size: clamp(28px,7vw,44px); font-weight: 800; color: rgba(255,255,255,.62); text-decoration: none; transition: color .2s; padding: 6px 0; }
 .mob a:hover { color: var(--dou); }
 .mob-cta { margin-top: 28px; background: var(--dou); color: var(--azul); border: none; padding: 14px 36px; border-radius: 100px; font-family: 'League Spartan', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
 
@@ -117,25 +117,25 @@ body { background: var(--azul); color: var(--tx); font-family: 'Mulish', sans-se
 .placar-hero-inner { max-width: 1120px; margin: 0 auto; padding: 0 52px; }
 .placar-hero h1 { font-family: 'League Spartan', sans-serif; font-weight: 800; letter-spacing: -.025em; line-height: 1.05; font-size: clamp(36px,5vw,68px); color: var(--branco); margin-bottom: 18px; }
 .placar-hero h1 em { font-style: normal; color: var(--dou); }
-.placar-hero p { font-size: 15px; font-weight: 300; color: rgba(255,255,255,.42); line-height: 1.85; max-width: 520px; }
+.placar-hero p { font-size: 15px; font-weight: 300; color: rgba(255,255,255,.62); line-height: 1.85; max-width: 520px; }
 .placar-divider { height: 1px; background: rgba(174,138,86,.12); max-width: 1120px; margin: 0 auto 64px; padding: 0 52px; }
 .placar-divider-line { height: 1px; background: rgba(174,138,86,.12); }
 
 /* ── DASHBOARD ── */
-.dash-sub-hdr { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: rgba(174,138,86,.45); margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
+.dash-sub-hdr { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: rgba(174,138,86,.9); margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
 .dash-sub-hdr::after { content: ''; flex: 1; height: 1px; background: rgba(174,138,86,.1); }
 .dash-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-bottom: 12px; }
 .dc { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; min-width: 0; }
 .dc-hero { grid-column: span 2; background: rgba(174,138,86,.07); border-color: rgba(174,138,86,.18); }
-.dc-curr { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; color: rgba(174,138,86,.55); margin-bottom: 4px; }
+.dc-curr { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; color: rgba(174,138,86,.9); margin-bottom: 4px; }
 .dc-n { font-family: 'League Spartan', sans-serif; font-weight: 800; color: var(--dou); line-height: 1; letter-spacing: -.025em; font-size: 34px; }
 .dc-hero .dc-n { font-size: clamp(28px,3.8vw,52px); }
 .dc-mid .dc-n { font-size: 40px; }
-.dc-lbl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.38); margin-top: 10px; }
-.dc-sub { font-size: 11px; font-weight: 300; color: rgba(255,255,255,.25); margin-top: 5px; line-height: 1.5; }
-.dc-n-pct { font-family: 'League Spartan', sans-serif; font-weight: 800; color: rgba(174,138,86,.45); font-size: 18px; line-height: 1.6; }
+.dc-lbl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.9); margin-top: 10px; }
+.dc-sub { font-size: 11px; font-weight: 300; color: rgba(255,255,255,.62); margin-top: 5px; line-height: 1.5; }
+.dc-n-pct { font-family: 'League Spartan', sans-serif; font-weight: 800; color: rgba(174,138,86,.9); font-size: 18px; line-height: 1.6; }
 .dc-seg-tabs-row { grid-column: span 4; display: flex; gap: 7px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.06); }
-.dc-seg-tab { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; border: 1px solid rgba(255,255,255,.1); color: rgba(255,255,255,.3); cursor: pointer; background: none; transition: background .2s, border-color .2s, color .2s; }
+.dc-seg-tab { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; border: 1px solid rgba(255,255,255,.1); color: rgba(255,255,255,.62); cursor: pointer; background: none; transition: background .2s, border-color .2s, color .2s; }
 .dc-seg-tab.on { background: var(--dou); border-color: var(--dou); color: var(--azul); font-weight: 700; }
 .dc-seg-val { display: none; }
 .dc-seg-val.active { display: block; }
@@ -144,9 +144,9 @@ body { background: var(--azul); color: var(--tx); font-family: 'Mulish', sans-se
 .time-point { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .time-v { font-family: 'League Spartan', sans-serif; font-size: 24px; font-weight: 800; color: var(--dou); line-height: 1; white-space: nowrap; }
 .time-hero .time-v { font-size: 34px; }
-.time-l { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.38); }
+.time-l { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.9); }
 .time-line { flex: 1; height: 1px; margin: 0 12px 16px; background: rgba(174,138,86,.25); }
-.dash-updated { margin-top: 20px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: rgba(174,138,86,.22); text-align: right; }
+.dash-updated { margin-top: 20px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: rgba(174,138,86,.9); text-align: right; }
 
 /* ── FOOTER v2 ── */
 .fv2 { padding: 64px 52px 52px; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 280px 1fr; gap: 80px; align-items: start; }
@@ -328,7 +328,7 @@ footer { background: var(--azul); border-top: 1px solid rgba(255,255,255,.06); }
 
     <div class="dash-time">
       <div class="dc-lbl" style="margin-top:0;margin-bottom:4px">Tempo para agendar uma reunião</div>
-      <div class="dc-sub" style="color:rgba(255,255,255,.22)">Histórico da nossa operação de prospecção ativa</div>
+      <div class="dc-sub" style="color:rgba(255,255,255,.62)">Histórico da nossa operação de prospecção ativa</div>
       <div class="time-flex">
         <div class="time-point">
           <div class="time-v">15h 23min</div>

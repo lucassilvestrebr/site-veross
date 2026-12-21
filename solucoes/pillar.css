@@ -6,18 +6,18 @@
 .ph-deco { position: absolute; inset: 0; pointer-events: none; }
 .ph-inner { position: relative; z-index: 1; }
 .ph-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
-.ph-bc { display: flex; align-items: center; gap: 8px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(174,138,86,.4); margin-bottom: 26px; }
-.ph-bc a { color: rgba(174,138,86,.55); text-decoration: none; transition: color .2s; }
+.ph-bc { display: flex; align-items: center; gap: 8px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(174,138,86,.9); margin-bottom: 26px; }
+.ph-bc a { color: rgba(174,138,86,.9); text-decoration: none; transition: color .2s; }
 .ph-bc a:hover { color: var(--dou); }
 .ph-bc-sep { color: rgba(174,138,86,.22); }
 .ph-badge { display: inline-flex; align-items: center; gap: 9px; background: rgba(174,138,86,.12); border: 1px solid rgba(174,138,86,.25); border-radius: 100px; padding: 6px 16px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--amen); margin-bottom: 26px; }
 .ph-badge-icon { font-size: 13px; color: var(--dou); }
 .ph h1 { font-size: clamp(34px, 4.4vw, 60px); color: var(--branco); margin-bottom: 22px; }
 .ph h1 em { font-style: normal; color: var(--dou-lt); }
-.ph-sub { font-size: 17px; font-weight: 300; color: rgba(255,255,255,.45); line-height: 1.85; max-width: 540px; margin-bottom: 36px; }
+.ph-sub { font-size: 17px; font-weight: 300; color: rgba(255,255,255,.62); line-height: 1.85; max-width: 540px; margin-bottom: 36px; }
 .ph-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .ph-side { background: rgba(255,255,255,.03); border: 1px solid rgba(174,138,86,.16); border-radius: 20px; padding: 30px 28px; }
-.ph-side-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.5); margin-bottom: 20px; }
+.ph-side-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: rgba(174,138,86,.9); margin-bottom: 20px; }
 .ph-side-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
 .ph-side-list li { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: 14px; color: rgba(255,255,255,.75); font-weight: 500; }
 .ph-side-list li:last-child { border-bottom: none; }
@@ -26,7 +26,7 @@
 /* ── BUTTONS (dark ctx) ── */
 .btn-dou { display: inline-flex; align-items: center; justify-content: center; background: var(--dou); color: var(--azul); border: none; padding: 14px 28px; border-radius: 100px; font-family: 'League Spartan', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; transition: background .2s; text-decoration: none; white-space: nowrap; }
 .btn-dou:hover { background: var(--dou-lt); }
-.btn-ghost { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: rgba(255,255,255,.5); border: 1.5px solid rgba(255,255,255,.14); padding: 13px 26px; border-radius: 100px; font-family: 'League Spartan', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; transition: border-color .2s, color .2s; text-decoration: none; white-space: nowrap; }
+.btn-ghost { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: rgba(255,255,255,.62); border: 1.5px solid rgba(255,255,255,.14); padding: 13px 26px; border-radius: 100px; font-family: 'League Spartan', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; transition: border-color .2s, color .2s; text-decoration: none; white-space: nowrap; }
 .btn-ghost:hover { border-color: var(--dou); color: var(--dou); }
 
 /* ── INTRO / PARA QUEM ── */
@@ -97,7 +97,7 @@
 .pcta-inner { text-align: center; padding: 84px 20px; }
 .pcta-inner h2 { font-size: clamp(28px, 4vw, 48px); color: var(--branco); max-width: 620px; margin: 0 auto 16px; }
 .pcta-inner h2 em { font-style: normal; color: var(--dou-lt); }
-.pcta-inner p { font-size: 16px; font-weight: 300; color: rgba(255,255,255,.36); max-width: 420px; margin: 0 auto 40px; line-height: 1.8; }
+.pcta-inner p { font-size: 16px; font-weight: 300; color: rgba(255,255,255,.62); max-width: 420px; margin: 0 auto 40px; line-height: 1.8; }
 .pcta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
 @media (max-width: 1024px) {
