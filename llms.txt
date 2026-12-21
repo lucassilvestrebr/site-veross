@@ -1,6 +1,6 @@
 # Veross — Arquitetura Comercial B2B
 
-> Enquanto o mercado oferece táticas isoladas, a Veross arquiteta o sistema. Estruturamos ecossistemas comerciais B2B integrando desenvolvimento humano, método e tecnologia — para que empresas cresçam com Receita, Recorrência, Rentabilidade e Replicabilidade.
+> Enquanto o mercado oferece táticas isoladas, a Veross arquiteta o sistema. Estruturamos ecossistemas comerciais B2B integrando desenvolvimento humano, método e tecnologia — para que empresas cresçam com Receita, Rentabilidade, Recorrência e Replicabilidade.
 
 ## Propósito
 
@@ -10,7 +10,7 @@ Porque vender mais resolve o mês. Estruturar como vender melhor é o que susten
 
 ## Missão
 
-Expandir mentes e elevar o nível das vendas B2B, estruturando ecossistemas comerciais que integram desenvolvimento humano, método e tecnologia — para que empresas cresçam com Receita, Recorrência, Rentabilidade e Replicabilidade.
+Expandir mentes e elevar o nível das vendas B2B, estruturando ecossistemas comerciais que integram desenvolvimento humano, método e tecnologia — para que empresas cresçam com Receita, Rentabilidade, Recorrência e Replicabilidade.
 
 ## Visão
 
@@ -35,8 +35,8 @@ Números: +173 empresas com ecossistema comercial estruturado · +5 milhões de 
 Os 4Rs são o resultado esperado de uma operação comercial bem estruturada. Sempre nessa ordem:
 
 1. Receita — geração de caixa consistente
-2. Recorrência — base de clientes que sustenta o negócio
-3. Rentabilidade — eficiência comercial, não só volume
+2. Rentabilidade — eficiência comercial, não só volume
+3. Recorrência — base de clientes que sustenta o negócio
 4. Replicabilidade — o processo funciona sem depender de pessoas-chave
 
 ## Método MHMA
@@ -58,7 +58,7 @@ O 2EOGM é o sistema operacional da Veross para arquitetar a operação comercia
 - G — Gestão: indicadores, forecast, rituais e liderança comercial.
 - M — Melhoria Contínua: ciclos de revisão, aprendizado e evolução do processo.
 
-Resultado ao final do 2EOGM: os 4Rs — Receita, Recorrência, Rentabilidade e Replicabilidade.
+Resultado ao final do 2EOGM: os 4Rs — Receita, Rentabilidade, Recorrência e Replicabilidade.
 
 ## C.E.C.E. — A Jornada Comercial Veross
 
@@ -123,7 +123,7 @@ Site: [www.veross.com.br](https://www.veross.com.br)
 
 - [O que é Arquitetura Comercial B2B e por que sua empresa precisa de uma](https://www.veross.com.br/blog/o-que-e-arquitetura-comercial-b2b.html)
 - [Como estruturar vendas B2B no Brasil em 2026](https://www.veross.com.br/blog/como-estruturar-vendas-b2b-no-brasil-em-2026.html)
-- [Os 4Rs: por que Receita, Recorrência, Rentabilidade e Replicabilidade devem guiar toda estratégia comercial](https://www.veross.com.br/blog/os-4rs-receita-recorrencia-rentabilidade-replicabilidade.html)
+- [Os 4Rs: por que Receita, Rentabilidade, Recorrência e Replicabilidade devem guiar toda estratégia comercial](https://www.veross.com.br/blog/os-4rs-receita-rentabilidade-recorrencia-replicabilidade.html)
 - [Como estruturar uma operação de pré-vendas B2B do zero com o sistema 2EOGM](https://www.veross.com.br/blog/como-estruturar-pre-vendas-b2b-do-zero-2eogm.html)
 - [Mentalidade, Habilidades, Método e Ação: os 4 pilares da transformação comercial B2B](https://www.veross.com.br/blog/metodo-mhma-mentalidade-habilidades-metodo-acao.html)
 - [Todos os artigos](https://www.veross.com.br/blog.html)
